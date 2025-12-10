@@ -29,8 +29,8 @@ Currently studying:
 - console applications
 - data structure implementations
 
-#My Goal
-Study CE at Politecnico di Milano or Politecnico di Torino, and work on:
+
+My goal is to Study CE at a technical university, and work on:
 - systems programming
 - OS concepts
 - embedded systems
